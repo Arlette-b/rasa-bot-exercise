@@ -2,6 +2,7 @@
 moodbot/.rasa/
 weatherbotplus/.rasa/
 testbot/.rasa/
+sentiment_bot/.rasa
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
