@@ -7,6 +7,7 @@ intents:
   - deny
   - mood_user
   - bot_challenge
+  - feedback
 
 entities:
 - sentiment
@@ -16,6 +17,11 @@ slots:
     mappings:
     - type: from_entity
       entity: sentiment
+  service:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: service
 
 responses:
   utter_greet:
