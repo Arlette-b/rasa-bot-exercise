@@ -82,6 +82,7 @@ nlu:
     - i am not sure
     - so far so good
     - could have been better
+    - i feel under the weather
 
 - intent: bot_challenge
   examples: |
