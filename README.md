@@ -12,7 +12,7 @@ Author: Charuta Pande
 #### 📝 Instructions
 - Clone/import this repository into your account and start codespaces.
 - You can work on the tasks individually but the discussion should preferrably be done as a group.
-- Note that some blocks have a dependency on previous blocks. Sequential execution of blocks is recommended.
+- It is recommended to follow the sequence of the tasks.
 
 ### 0. Setup
 Go to **Terminal** below and run the following commands one by one (copy-paste):
@@ -45,6 +45,7 @@ python -m pip install spacy==3.4.4
 ```
 python -m pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_md-3.4.1/en_core_web_md-3.4.1-py3-none-any.whl
 ```
+#### Note: The above steps have to be repeated every time your Codespace restarts! 
 <h3 style="color:blue;">Task: Complete the following steps to understand the current project</h3>
 
 ### 1. Understand the project structure
@@ -66,7 +67,7 @@ python -m pip install https://github.com/explosion/spacy-models/releases/downloa
 
 ### 2. Train your Bot
 
-- Open the Terminal created above.
+- Go to the **Terminal**.
 - Run the following commands on the command line one after the other (copy-paste):
 ```
 cd sentiment_bot
@@ -96,7 +97,7 @@ rasa train
 
 ### 4. Understand bot's NLU Pipeline
 
-#### 1. Understand the NLU pipeline domain-specific embeddings
+#### 1. Understand the NLU pipeline (combined pretrained and domain-specific embeddings)
 - Open the config.yml file and observe the NLU pipeline.
 - Note the sequence of the components in the NLU pipeline.
 
@@ -175,6 +176,6 @@ Go to the Rasa widget and chat with your bot. If the interaction needs to be imp
 - Chat with your bot, enter the appropriate slot values and correct the bot's understanding if necessary.
 - At the end of the interaction, a new story is automatically added to stories.yml.
 
-#### Repeat the above steps until you are satisfied with your bot. Adapt the training data, definitions or pipeline configuration and retry.
+#### Repeat the above steps until you are satisfied with your bot. Adapt the training data, definitions or pipeline configuration and retry. Every time you change data or configuration, remember to train the bot!
 
 <h3 style="color:blue;">Task: Play the role of a happy/dissatisfied/neutral customer and interact with your sentiment-aware customer service bot.  Include the resulting conversations (most interesting) and your observations in your deliverable.</h3>
